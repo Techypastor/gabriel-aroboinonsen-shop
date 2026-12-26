@@ -704,7 +704,7 @@
 </header>
 
 <main id="top">
-<div style="text-align:center;padding:28px 16px 4px"><div style="font-family:Georgia,serif;font-size:clamp(26px,4vw,40px);font-weight:700">Gabriel Aroboinonsen <span style="color:#c9a227">Store</span></div><nav style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:16px"><a class="store-tab" data-filter="Books" href="#shop">Books</a><a class="store-tab" data-filter="Courses" href="#shop">Courses</a><a class="store-tab" data-filter="Devotionals" href="#shop">Ministry Resources</a><a class="store-tab" data-filter="Audio" href="#shop">Audio</a></nav></div><style>.store-tab{padding:9px 18px;border:1px solid rgba(201,162,39,.55);border-radius:999px;color:inherit;text-decoration:none;font-weight:600}</style>
+<div style="text-align:center;padding:28px 16px 4px"><div style="font-family:Georgia,serif;font-size:clamp(26px,4vw,40px);font-weight:700">Gabriel Aroboinonsen <span style="color:#c9a227">Store</span></div><nav style="display:flex;gap:6px;justify-content:center;flex-wrap:nowrap;margin-top:16px"><a class="store-tab" data-filter="Books" href="#shop">Books</a><a class="store-tab" data-filter="Courses" href="#shop">Courses</a><a class="store-tab" data-filter="Devotionals" href="#shop">Ministry Resources</a><a class="store-tab" data-filter="Audio" href="#shop">Audio</a></nav></div><style>.store-tab{padding:8px 10px;font-size:13px;white-space:nowrap;border:1px solid rgba(201,162,39,.55);border-radius:999px;color:inherit;text-decoration:none;font-weight:600}</style>
 
 
   <!-- HERO -->
@@ -1119,7 +1119,7 @@
 
   /* hero + bundle covers */
   var heroCovers = document.querySelectorAll(".hero-books .cover");
-  [PRODUCTS[2], PRODUCTS[1], PRODUCTS[0]].forEach(function(p,i){
+  [PRODUCTS[2], PRODUCTS[0], PRODUCTS[3]].forEach(function(p,i){
     if(heroCovers[i]) heroCovers[i].outerHTML = coverHTML(p, heroCovers[i].className.replace("cover","").trim());
   });
   var bundleCovers = document.querySelectorAll(".bundle-books .cover");
@@ -1213,7 +1213,7 @@
   function renderGrid(){
     shelfSeq = 0;
     if(state.cat==="All" && !state.query && state.sort==="featured"){
-      var top = PRODUCTS.slice().sort(function(a,b){return b.reviews-a.reviews;}).slice(0,6);
+      var top = PRODUCTS.filter(function(p){return p.id!=="free-prayer-guide";}).slice().sort(function(a,b){return (b.id==="healing-weapons")-(a.id==="healing-weapons") || b.reviews-a.reviews;}).slice(0,6);
       grid.innerHTML =
           shelfHTML("Check out the topselling books of 2026", top)
         + shelfHTML("Books", PRODUCTS.filter(function(p){return p.cat==="Books";}))
