@@ -672,8 +672,6 @@
   .about-card{background:linear-gradient(160deg,#242424,#181818)}
   footer{background:#161616}
   .hero-badge{background:#262626}
-.all-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;align-items:stretch}@media(max-width:800px){.all-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}}@media(max-width:460px){.all-grid{grid-template-columns:1fr}}
-.card{display:flex;flex-direction:column;height:100%}.card-body{display:flex;flex-direction:column;flex:1}.card-body h3{min-height:2.6em}.formats{display:flex;flex-wrap:nowrap;gap:6px;margin-top:auto}.formats .fmt{flex:1 1 0;font-size:11px;padding:7px 4px;white-space:nowrap}.card-actions{margin-top:10px}.card-actions .add-btn{width:100%;min-height:52px}.shelf-row{align-items:stretch}
 </style>
 </head>
 <body>
@@ -1033,31 +1031,36 @@
     { id:"wealthy-minister", title:"The Wealthy Minister's Secret", cat:"Books", tag:"Bestseller", tagGold:true,
       desc:"Biblical principles for building a ministry that is spiritually strong and financially sustained — without compromise.",
       rating:4.9, reviews:412, hue:"linear-gradient(155deg,#8a6a2f,#57400f)", pages:"228 pages", links:{spotify:""},
-      formats:[{name:"Paperback/eBook",note:"Printed book, shipped to you",price:9500,old:12000},
+      formats:[{name:"Paperback",note:"Printed book, shipped to you",price:9500,old:12000},
+               {name:"eBook",note:"PDF + EPUB, instant delivery",price:4500,old:6000},
                {name:"Audio",note:"Full audiobook on Spotify",price:6000,old:7500}] },
     { id:"free-prayer-guide", title:"Morning Prayer & Declaration Guide", cat:"Devotionals", free:true, tag:"Free", tagGold:false,
       desc:"Start every day with scripture, prayer and bold declarations — a free 14-day guide sent straight to your email.",
       rating:4.9, reviews:618, hue:"linear-gradient(155deg,#128c4b,#075e33)", pages:"14 days · PDF",
       links:{gumroad:""},
-      formats:[{name:"eBook",note:"Free eBook, delivered to your email",price:0},{name:"Audio",note:"Free audio on Spotify",price:0}] },
+      formats:[{name:"eBook",note:"PDF, delivered by Gumroad to your email",price:0,old:0}] },
     { id:"healing-weapons", title:"Spiritual Healing Weapons", cat:"Books", tag:"New",
       desc:"Prayers, scriptures and declarations for healing of body, soul and spirit — a weapon for every believer's shelf.",
       rating:4.8, reviews:286, hue:"linear-gradient(155deg,#14608f,#0a2e47)", pages:"176 pages", links:{spotify:""},
-      formats:[{name:"Paperback/eBook",note:"Printed book, shipped to you",price:7500,old:9500},
+      formats:[{name:"Paperback",note:"Printed book, shipped to you",price:7500,old:9500},
+               {name:"eBook",note:"PDF + EPUB, instant delivery",price:3500,old:4500},
                {name:"Audio",note:"Guided prayer audio on Spotify",price:5000,old:6500}] },
     { id:"breakfree", title:"Break Free in 3 Steps", cat:"Books", tag:"",
       desc:"A clear, grace-filled path out of pornography and secret habits — honest, practical and full of hope.",
       rating:4.9, reviews:531, hue:"linear-gradient(155deg,#0f4c5c,#082f3a)", pages:"142 pages",
-      formats:[{name:"Paperback/eBook",note:"Printed book, shipped to you",price:6500,old:8000}] },
+      formats:[{name:"Paperback",note:"Printed book, shipped to you",price:6500,old:8000},
+               {name:"eBook",note:"PDF + EPUB, instant delivery",price:3000,old:4000}] },
     { id:"social-media-demons", title:"Conquering Social Media Demons", cat:"Books", tag:"",
       desc:"Reclaim your time, mind and family from the endless scroll — a believer's guide to digital freedom.",
       rating:4.7, reviews:198, hue:"linear-gradient(155deg,#1c3d5a,#0b1f33)", pages:"164 pages", links:{spotify:""},
-      formats:[{name:"Paperback/eBook",note:"Printed book, shipped to you",price:7000,old:9000},
+      formats:[{name:"Paperback",note:"Printed book, shipped to you",price:7000,old:9000},
+               {name:"eBook",note:"PDF + EPUB, instant delivery",price:3500,old:4500},
                {name:"Audio",note:"Full audiobook on Spotify",price:5000,old:6000}] },
     { id:"devotional-30", title:"30-Day Devotional & Prayer Journal", cat:"Devotionals", tag:"Gift pick", tagGold:true,
       desc:"Thirty mornings of scripture, reflection and guided prayer, with journaling space for your own walk with God.",
       rating:4.9, reviews:364, hue:"linear-gradient(155deg,#2a6f97,#123c57)", pages:"120 pages",
-      formats:[{name:"Paperback/eBook",note:"Printed journal, shipped to you",price:5500,old:7000}] },
+      formats:[{name:"Paperback",note:"Printed journal, shipped to you",price:5500,old:7000},
+               {name:"eBook",note:"Fillable PDF, instant delivery",price:2500,old:3500}] },
     { id:"ministers-course", title:"Ministers Wealth System — Course", cat:"Courses", tag:"8 modules",
       desc:"The complete 8-module training for pastors and ministry leaders: funding, structure, growth and sustainability.",
       rating:5.0, reviews:147, hue:"linear-gradient(155deg,#5b4a8a,#33265c)", pages:"8 modules · video + workbook", links:{selar:"https://selar.com/819hmty566"},
@@ -1072,11 +1075,12 @@
       desc:"Seven days of healing verses, short reflections and a prayer for each day — free for you and to share.",
       rating:4.8, reviews:402, hue:"linear-gradient(155deg,#0f766e,#083f3a)", pages:"7 days · PDF",
       links:{gumroad:""},
-      formats:[{name:"eBook",note:"Free eBook, delivered to your email",price:0},{name:"Audio",note:"Free audio on Spotify",price:0}] },
+      formats:[{name:"eBook",note:"PDF, delivered by Gumroad to your email",price:0,old:0}] },
     { id:"family-workbook", title:"Kingdom Family Workbook", cat:"Devotionals", tag:"New",
       desc:"A guided workbook for couples and parents: building a home where faith is lived, not just spoken.",
       rating:4.7, reviews:96, hue:"linear-gradient(155deg,#38618c,#1b3550)", pages:"98 pages",
-      formats:[{name:"Paperback/eBook",note:"Printed workbook, shipped",price:6000,old:7500}] }
+      formats:[{name:"Paperback",note:"Printed workbook, shipped",price:6000,old:7500},
+               {name:"eBook",note:"Fillable PDF, instant delivery",price:3000,old:4000}] }
   ];
 
   var BUNDLE = { id:"ministry-bundle", title:"The Ministry Growth Bundle", cat:"Bundle",
@@ -1129,7 +1133,7 @@
     b.textContent = c;
     b.setAttribute("aria-pressed", c==="All" ? "true" : "false");
     b.addEventListener("click", function(){
-      state.cat = c; state.allView = (c==="All");
+      state.cat = c;
       pillsEl.querySelectorAll(".pill").forEach(function(x){
         var on = x.textContent===c;
         x.classList.toggle("active", on);
@@ -1200,12 +1204,11 @@
     return '<div class="shelf"><div class="shelf-head"><h3 class="shelf-title">'+esc(title)+'</h3>'
       + '<button class="shelf-arrow" data-scroll="'+id+'" aria-label="Scroll '+esc(title)+' row">'
       + '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></div>'
-      + '<div class="all-grid" id="'+id+'">' + list.map(cardHTML).join("") + '</div></div>';
+      + '<div class="shelf-row" id="'+id+'">' + list.map(cardHTML).join("") + '</div></div>';
   }
 
   function renderGrid(){
     shelfSeq = 0;
-    if(state.cat==="All" && state.allView){ var allList=visibleProducts(); grid.innerHTML='<div class="shelf"><div class="shelf-head"><h3 class="shelf-title">All resources</h3></div><div class="all-grid">'+allList.map(cardHTML).join("")+'</div></div>'; return; }
     if(state.cat==="All" && !state.query && state.sort==="featured"){
       var top = PRODUCTS.slice().sort(function(a,b){return b.reviews-a.reviews;}).slice(0,6);
       grid.innerHTML =
