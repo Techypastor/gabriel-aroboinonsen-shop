@@ -672,6 +672,8 @@
   .about-card{background:linear-gradient(160deg,#242424,#181818)}
   footer{background:#161616}
   .hero-badge{background:#262626}
+.all-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;align-items:stretch}@media(max-width:800px){.all-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}}@media(max-width:460px){.all-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}}
+.card{display:flex;flex-direction:column;height:100%}.card-body{display:flex;flex-direction:column;flex:1}.card-body h3{min-height:2.6em}.pill-row{min-height:34px}.formats{display:flex;flex-wrap:nowrap;gap:6px;margin-top:auto;min-height:38px}.formats .fmt{flex:1 1 0;font-size:12px;padding:8px 4px;white-space:nowrap}.card-actions{margin-top:10px}.card-actions .add-btn{width:100%;min-height:54px}.card-sub-actions{min-height:44px}.shelf-row{align-items:stretch}
 </style>
 </head>
 <body>
@@ -767,7 +769,7 @@
         <div>
           <div class="sec-eyebrow">The Collection</div>
           <h2>Shop books &amp; <em>resources</em></h2>
-          <p>Choose your format on every title — paperback for your shelf, eBook for your phone, audio for the road. Paid resources check out with <b style="color:#fff">Buy Securely</b> in Dollars or Naira; free resources are <b style="color:#fff">Get Now</b> through Gumroad; audiobooks redirect to <b style="color:#fff">Spotify</b>. Sample catalogue shown — titles, prices, ratings, reviews and store figures are dummy placeholders to be replaced with your real ones.</p>
+          <p>Choose your format on every title — paperback for your shelf, eBook for your phone, audio for the road.</p>
         </div>
       </div>
 
@@ -1171,9 +1173,10 @@
       ? '<button class="add-btn buy-btn get-btn" data-get="'+p.id+'" aria-label="Get '+esc(p.title)+' free via Gumroad"><span class="cta-main">Get Now</span><span class="cta-sub">Free</span></button>'
       : audio
         ? '<button class="add-btn buy-btn spotify-btn" data-buy="'+p.id+'" aria-label="Listen to '+esc(p.title)+' on Spotify"><span class="cta-main">'+SPOTIFY_SVG+'Listen on Spotify</span><span class="cta-sub">Audiobook</span></button>'
-        : '<button class="add-btn buy-btn" data-buy="'+p.id+'" aria-label="Buy '+esc(p.title)+' securely"><span class="cta-main">'+lockSvg+'Buy Securely</span></button>';
+        : (f.name==='Paperback' ? '<button class="add-btn buy-btn" data-buy="'+p.id+'" aria-label="Buy '+esc(p.title)+' on Amazon"><span class="cta-main">Buy on Amazon</span><span class="cta-sub">Price on Amazon</span></button>' : '<button class="add-btn buy-btn" data-buy="'+p.id+'" aria-label="Buy '+esc(p.title)+' securely"><span class="cta-main">'+lockSvg+'Buy Securely</span></button>');
     var pricePill = p.free
       ? '<span class="price-pill free-pill">FREE</span>'
+      : f.name==="Paperback" ? '<span class="price-pill" style="background:#ff9900;color:#111;font-weight:700">amazon</span>'
       : '<span class="price-pill">'+money(f.price)+(f.old ? ' <s>'+money(f.old)+'</s>' : '')+'</span>';
     return '<article class="card">'
       + '<div class="card-media">'
@@ -1202,7 +1205,7 @@
     if(!list.length) return "";
     var id = "shelf-row-" + (++shelfSeq);
     return '<div class="shelf"><div class="shelf-head"><h3 class="shelf-title">'+esc(title)+'</h3>'
-      + '<button class="shelf-arrow" data-scroll="'+id+'" aria-label="Scroll '+esc(title)+' row">'
+      + '<button class="shelf-arrow" data-seeall="'+id+'" aria-label="See all '+esc(title)+' row">'
       + '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></div>'
       + '<div class="shelf-row" id="'+id+'">' + list.map(cardHTML).join("") + '</div></div>';
   }
@@ -1229,10 +1232,12 @@
   }
 
   grid.addEventListener("click", function(e){
-    var sc = e.target.closest("[data-scroll]");
+    var sc = e.target.closest("[data-seeall]");
     if(sc){
-      var row = document.getElementById(sc.getAttribute("data-scroll"));
-      if(row) row.scrollBy({left: Math.max(row.clientWidth*0.8, 320), behavior:"smooth"});
+      var shelfEl = sc.closest(".shelf");
+      var titleEl = shelfEl ? shelfEl.querySelector(".shelf-title") : null;
+      var rowEl = document.getElementById(sc.getAttribute("data-seeall"));
+      if(rowEl){ grid.innerHTML = '<div class="shelf"><div class="shelf-head"><h3 class="shelf-title">'+(titleEl?titleEl.textContent:"All")+'</h3></div><div class="all-grid">'+rowEl.innerHTML+'</div></div>'; grid.scrollIntoView({behavior:"smooth"}); }
       return;
     }
     var fmt = e.target.closest("[data-fmt]");
