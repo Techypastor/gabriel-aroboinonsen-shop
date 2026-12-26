@@ -684,7 +684,7 @@
       <span class="monogram" aria-hidden="true">GA</span>
       <span>
         <span class="brand-name">Gabriel Aroboinonsen</span>
-        <span class="brand-sub" style="display:block">Books &amp; Ministry Store</span>
+        <span class="brand-sub" id="userName" style="display:block;cursor:pointer" title="Sign in">Sign in</span>
       </span>
     </a>
     <nav class="nav-links" aria-label="Store">
@@ -702,14 +702,15 @@
 </header>
 
 <main id="top">
+<div style="text-align:center;padding:28px 16px 4px"><div style="font-family:Georgia,serif;font-size:clamp(26px,4vw,40px);font-weight:700">Gabriel Aroboinonsen <span style="color:#c9a227">Store</span></div><nav style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:16px"><a class="store-tab" data-filter="Books" href="#shop">Books</a><a class="store-tab" data-filter="Courses" href="#shop">Courses</a><a class="store-tab" data-filter="Devotionals" href="#shop">Ministry Resources</a><a class="store-tab" data-filter="Audio" href="#shop">Audio</a></nav></div><style>.store-tab{padding:9px 18px;border:1px solid rgba(201,162,39,.55);border-radius:999px;color:inherit;text-decoration:none;font-weight:600}.store-tab:hover{background:rgba(201,162,39,.15)}</style>
+
 
   <!-- HERO -->
   <div class="hero">
     <div class="wrap hero-grid">
       <div>
-        <span class="kicker">Books · Courses · Ministry Resources</span>
-        <h1>Words that build faith, <em>family</em> and future.</h1>
-        <p class="lead">Pastor | Host, LikeGod Podcast &amp; The Chronicles Show<br>Experience God. Find meaning. Live fulfilled.</p>
+        <h1>Experience <em>God.</em> Find <em>meaning.</em> Live <em>fulfilled.</em></h1>
+        <p class="lead">Welcome to the official store of Gabriel Aroboinonsen. Shop life-changing books, devotionals, sermon resources and ministry training — in paperback and eBook, with audiobooks on Spotify, delivered anywhere in Nigeria and beyond.</p>
         <div class="hero-ctas">
           <a class="btn btn-primary" href="#shop">Shop the collection
             <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
@@ -865,8 +866,8 @@
       <div class="about-card">
         <div class="monogram" aria-hidden="true">GA</div>
         <h3>Gabriel Aroboinonsen</h3>
-        <div class="role">Pastor | Host, LikeGod Podcast &amp; The Chronicles Show</div>
-        <p>Experience God. Find meaning. Live fulfilled.</p>
+        <div class="role">Author · Teacher · Ministry Leader</div>
+        <p>Gabriel writes and teaches to help believers live free, fruitful and full of faith — at home, in church and in the marketplace. Every resource in this store carries that same assignment.</p>
       </div>
       <div class="about-copy">
         <div class="sec-eyebrow">About the Store</div>
@@ -928,10 +929,10 @@
           <span class="monogram" aria-hidden="true">GA</span>
           <span>
             <span class="brand-name">Gabriel Aroboinonsen</span>
-            <span class="brand-sub" style="display:block">Books &amp; Ministry Store</span>
+            <span class="brand-sub" id="userName" style="display:block;cursor:pointer" title="Sign in">Sign in</span>
           </span>
         </a>
-        <p>Pastor | Host, LikeGod Podcast &amp; The Chronicles Show<br>Experience God. Find meaning. Live fulfilled.</p>
+        <p>Books, devotionals, courses and ministry resources to build faith, family and future.</p>
       </div>
       <div>
         <h4>Shop</h4>
@@ -1649,5 +1650,6 @@
   renderCart();
 })();
 </script>
+<script>(function(){var el=document.getElementById('userName');function show(){var n=localStorage.getItem('storeUserName');el.textContent=n?n:'Sign in';}el.addEventListener('click',function(e){e.preventDefault();var n=prompt('Enter your name');if(n){localStorage.setItem('storeUserName',n.trim());show();}});show();document.querySelectorAll('.store-tab').forEach(function(t){t.addEventListener('click',function(){var f=t.getAttribute('data-filter');setTimeout(function(){document.querySelectorAll('button').forEach(function(b){if(b.textContent.trim()===f)b.click();});},50);});});})();</script>
 </body>
 </html>
