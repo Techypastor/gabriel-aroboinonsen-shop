@@ -1039,7 +1039,7 @@
       desc:"Start every day with scripture, prayer and bold declarations — a free 14-day guide sent straight to your email.",
       rating:4.9, reviews:618, hue:"linear-gradient(155deg,#128c4b,#075e33)", pages:"14 days · PDF",
       links:{gumroad:""},
-      formats:[{name:"eBook",note:"Free eBook, delivered to your email",price:0}] },
+      formats:[{name:"eBook",note:"Free eBook, delivered to your email",price:0},{name:"Audio",note:"Free audio on Spotify",price:0}] },
     { id:"healing-weapons", title:"Spiritual Healing Weapons", cat:"Books", tag:"New",
       desc:"Prayers, scriptures and declarations for healing of body, soul and spirit — a weapon for every believer's shelf.",
       rating:4.8, reviews:286, hue:"linear-gradient(155deg,#14608f,#0a2e47)", pages:"176 pages", links:{spotify:""},
@@ -1072,7 +1072,7 @@
       desc:"Seven days of healing verses, short reflections and a prayer for each day — free for you and to share.",
       rating:4.8, reviews:402, hue:"linear-gradient(155deg,#0f766e,#083f3a)", pages:"7 days · PDF",
       links:{gumroad:""},
-      formats:[{name:"eBook",note:"Free eBook, delivered to your email",price:0}] },
+      formats:[{name:"eBook",note:"Free eBook, delivered to your email",price:0},{name:"Audio",note:"Free audio on Spotify",price:0}] },
     { id:"family-workbook", title:"Kingdom Family Workbook", cat:"Devotionals", tag:"New",
       desc:"A guided workbook for couples and parents: building a home where faith is lived, not just spoken.",
       rating:4.7, reviews:96, hue:"linear-gradient(155deg,#38618c,#1b3550)", pages:"98 pages",
@@ -1200,7 +1200,7 @@
     return '<div class="shelf"><div class="shelf-head"><h3 class="shelf-title">'+esc(title)+'</h3>'
       + '<button class="shelf-arrow" data-scroll="'+id+'" aria-label="Scroll '+esc(title)+' row">'
       + '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></div>'
-      + '<div class="shelf-row" id="'+id+'">' + list.map(cardHTML).join("") + '</div></div>';
+      + '<div class="all-grid" id="'+id+'">' + list.map(cardHTML).join("") + '</div></div>';
   }
 
   function renderGrid(){
