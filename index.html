@@ -672,7 +672,8 @@
   .about-card{background:linear-gradient(160deg,#242424,#181818)}
   footer{background:#161616}
   .hero-badge{background:#262626}
-.all-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}@media(max-width:800px){.all-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}}@media(max-width:460px){.all-grid{grid-template-columns:1fr}}
+.all-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;align-items:stretch}@media(max-width:800px){.all-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}}@media(max-width:460px){.all-grid{grid-template-columns:1fr}}
+.card{display:flex;flex-direction:column;height:100%}.card-body{display:flex;flex-direction:column;flex:1}.card-body h3{min-height:2.6em}.formats{display:flex;flex-wrap:nowrap;gap:6px;margin-top:auto}.formats .fmt{flex:1 1 0;font-size:11px;padding:7px 4px;white-space:nowrap}.card-actions{margin-top:10px}.card-actions .add-btn{width:100%;min-height:52px}.shelf-row{align-items:stretch}
 </style>
 </head>
 <body>
@@ -703,7 +704,7 @@
 </header>
 
 <main id="top">
-<div style="text-align:center;padding:28px 16px 4px"><div style="font-family:Georgia,serif;font-size:clamp(26px,4vw,40px);font-weight:700">Gabriel Aroboinonsen <span style="color:#c9a227">Store</span></div><nav style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:16px"><a class="store-tab" data-filter="Books" href="#shop">Books</a><a class="store-tab" data-filter="Courses" href="#shop">Courses</a><a class="store-tab" data-filter="Devotionals" href="#shop">Ministry Resources</a><a class="store-tab" data-filter="Audio" href="#shop">Audio</a></nav></div><style>.store-tab{padding:9px 18px;border:1px solid rgba(201,162,39,.55);border-radius:999px;color:inherit;text-decoration:none;font-weight:600}.store-tab:hover{background:rgba(201,162,39,.15)}</style>
+<div style="text-align:center;padding:28px 16px 4px"><div style="font-family:Georgia,serif;font-size:clamp(26px,4vw,40px);font-weight:700">Gabriel Aroboinonsen <span style="color:#c9a227">Store</span></div><nav style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:16px"><a class="store-tab" data-filter="Books" href="#shop">Books</a><a class="store-tab" data-filter="Courses" href="#shop">Courses</a><a class="store-tab" data-filter="Devotionals" href="#shop">Ministry Resources</a><a class="store-tab" data-filter="Audio" href="#shop">Audio</a></nav></div><style>.store-tab{padding:9px 18px;border:1px solid rgba(201,162,39,.55);border-radius:999px;color:inherit;text-decoration:none;font-weight:600}</style>
 
 
   <!-- HERO -->
@@ -711,12 +712,12 @@
     <div class="wrap hero-grid">
       <div>
         <h1>Experience <em>God.</em> Find <em>meaning.</em> Live <em>fulfilled.</em></h1>
-        <p class="lead">Welcome to the official store of Gabriel Aroboinonsen. Shop life-changing books, devotionals, sermon resources and ministry training — as eBooks and audiobooks on Spotify, delivered anywhere in Nigeria and beyond.</p>
+        <p class="lead">Welcome to the official store of Gabriel Aroboinonsen. Shop life-changing books, devotionals, sermon resources and ministry training — in paperback and eBook, with audiobooks on Spotify, delivered anywhere in Nigeria and beyond.</p>
         <div class="hero-ctas">
           <a class="btn btn-primary" href="#shop">Shop the collection
             <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
           </a>
-          <a class="btn btn-ghost" href="#shop" data-filter="Free" onclick="setTimeout(function(){document.querySelectorAll('button').forEach(function(b){if(b.textContent.trim()==='Free')b.click();});},50)">Get Free Books</a>
+          <a class="btn btn-ghost" href="#shop" onclick="setTimeout(function(){document.querySelectorAll('button').forEach(function(b){if(b.textContent.trim()==='Free')b.click();});},50)">Get Free Books</a>
           <a class="btn btn-ghost" href="#bundle">View the bundle deal</a>
         </div>
         <div class="hero-stats">
@@ -752,7 +753,7 @@
       </div>
       <div class="trust-item">
         <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#8ab4f8" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7z"/><circle cx="7" cy="18.5" r="1.8"/><circle cx="17.5" cy="18.5" r="1.8"/></svg>
-        <div><b>Instant delivery</b><span>eBooks and audio delivered anywhere</span></div>
+        <div><b>Nationwide delivery</b><span>Paperbacks shipped to all 36 states + FCT</span></div>
       </div>
       <div class="trust-item">
         <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#8ab4f8" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-4-7.5"/><path d="M21 3v6h-6"/></svg>
@@ -768,7 +769,7 @@
         <div>
           <div class="sec-eyebrow">The Collection</div>
           <h2>Shop books &amp; <em>resources</em></h2>
-          <p>Choose your format on every title — eBook for your phone, audio for the road. Paid resources check out with <b style="color:#fff">Buy Securely</b> in Dollars or Naira; free resources are <b style="color:#fff">Get Now</b> through Gumroad; audiobooks redirect to <b style="color:#fff">Spotify</b>. Sample catalogue shown — titles, prices, ratings, reviews and store figures are dummy placeholders to be replaced with your real ones.</p>
+          <p>Choose your format on every title — paperback for your shelf, eBook for your phone, audio for the road. Paid resources check out with <b style="color:#fff">Buy Securely</b> in Dollars or Naira; free resources are <b style="color:#fff">Get Now</b> through Gumroad; audiobooks redirect to <b style="color:#fff">Spotify</b>. Sample catalogue shown — titles, prices, ratings, reviews and store figures are dummy placeholders to be replaced with your real ones.</p>
         </div>
       </div>
 
@@ -804,8 +805,8 @@
           <h2>The Ministry Growth <em>Bundle</em></h2>
           <p>Three of our most-loved resources in one box — built for pastors, church workers and believers who want to grow in faith and in assignment.</p>
           <ul>
-            <li><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#25d366" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg>The Wealthy Minister's Secret — eBook + audio</li>
-            <li><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#25d366" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg>Spiritual Healing Weapons — eBook + audio on Spotify</li>
+            <li><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#25d366" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg>The Wealthy Minister's Secret — paperback + eBook</li>
+            <li><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#25d366" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg>Spiritual Healing Weapons — paperback + audio on Spotify</li>
             <li><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#25d366" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg>30-Day Devotional &amp; Prayer Journal</li>
             <li><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#25d366" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg>Free nationwide delivery on the bundle</li>
           </ul>
@@ -836,7 +837,7 @@
         <div>
           <div class="sec-eyebrow">Ordering Options</div>
           <h2>Three ways to <em>receive</em> your order</h2>
-          <p>Pick what suits you at checkout. Digital items arrive in minutes, wherever you are.</p>
+          <p>Pick what suits you at checkout. Digital items arrive in minutes; paperbacks are packed with care and tracked to your door.</p>
         </div>
       </div>
       <div class="options">
@@ -849,7 +850,7 @@
         <div class="option">
           <div class="o-icon"><svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="#8ab4f8" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7z"/><circle cx="7" cy="18.5" r="1.8"/><circle cx="17.5" cy="18.5" r="1.8"/></svg></div>
           <h3>Doorstep Delivery</h3>
-          <p>eBooks and audio are delivered digitally, instantly after checkout.</p>
+          <p>Paperbacks and journals shipped nationwide with tracking. Lagos 1–2 working days; other states 2–5 working days.</p>
           <div class="o-price">₦2,500 – ₦4,500 <span>· free over ₦50,000</span></div>
         </div>
         <div class="option">
@@ -899,7 +900,7 @@
           <div class="a">Immediately after payment, a download link is sent to your email and phone, and eBooks open on any phone, tablet or computer. Audiobooks are different: choose the Audio format and you are redirected to Spotify, where the audiobook lives in your Spotify library to listen on any device.</div>
         </details>
         <details>
-          <summary>How fast is delivery?</summary>
+          <summary>How long does paperback delivery take?</summary>
           <div class="a">Lagos orders arrive in 1–2 working days. Other states take 2–5 working days depending on distance. You will receive tracking details as soon as your parcel leaves us. Delivery is free on orders over ₦50,000.</div>
         </details>
         <details>
@@ -1032,36 +1033,36 @@
     { id:"wealthy-minister", title:"The Wealthy Minister's Secret", cat:"Books", tag:"Bestseller", tagGold:true,
       desc:"Biblical principles for building a ministry that is spiritually strong and financially sustained — without compromise.",
       rating:4.9, reviews:412, hue:"linear-gradient(155deg,#8a6a2f,#57400f)", pages:"228 pages", links:{spotify:""},
-      formats:[{name:"eBook",note:"PDF + EPUB, instant delivery",price:4500,old:6000},
+      formats:[{name:"Paperback/eBook",note:"Printed book, shipped to you",price:9500,old:12000},
                {name:"Audio",note:"Full audiobook on Spotify",price:6000,old:7500}] },
     { id:"free-prayer-guide", title:"Morning Prayer & Declaration Guide", cat:"Devotionals", free:true, tag:"Free", tagGold:false,
       desc:"Start every day with scripture, prayer and bold declarations — a free 14-day guide sent straight to your email.",
       rating:4.9, reviews:618, hue:"linear-gradient(155deg,#128c4b,#075e33)", pages:"14 days · PDF",
       links:{gumroad:""},
-      formats:[{name:"eBook",note:"PDF, delivered by Gumroad to your email",price:0,old:0}] },
+      formats:[{name:"eBook",note:"Free eBook, delivered to your email",price:0}] },
     { id:"healing-weapons", title:"Spiritual Healing Weapons", cat:"Books", tag:"New",
       desc:"Prayers, scriptures and declarations for healing of body, soul and spirit — a weapon for every believer's shelf.",
       rating:4.8, reviews:286, hue:"linear-gradient(155deg,#14608f,#0a2e47)", pages:"176 pages", links:{spotify:""},
-      formats:[{name:"eBook",note:"PDF + EPUB, instant delivery",price:3500,old:4500},
+      formats:[{name:"Paperback/eBook",note:"Printed book, shipped to you",price:7500,old:9500},
                {name:"Audio",note:"Guided prayer audio on Spotify",price:5000,old:6500}] },
     { id:"breakfree", title:"Break Free in 3 Steps", cat:"Books", tag:"",
       desc:"A clear, grace-filled path out of pornography and secret habits — honest, practical and full of hope.",
       rating:4.9, reviews:531, hue:"linear-gradient(155deg,#0f4c5c,#082f3a)", pages:"142 pages",
-      formats:[{name:"eBook",note:"PDF + EPUB, instant delivery",price:3000,old:4000}] },
+      formats:[{name:"Paperback/eBook",note:"Printed book, shipped to you",price:6500,old:8000}] },
     { id:"social-media-demons", title:"Conquering Social Media Demons", cat:"Books", tag:"",
       desc:"Reclaim your time, mind and family from the endless scroll — a believer's guide to digital freedom.",
       rating:4.7, reviews:198, hue:"linear-gradient(155deg,#1c3d5a,#0b1f33)", pages:"164 pages", links:{spotify:""},
-      formats:[{name:"eBook",note:"PDF + EPUB, instant delivery",price:3500,old:4500},
+      formats:[{name:"Paperback/eBook",note:"Printed book, shipped to you",price:7000,old:9000},
                {name:"Audio",note:"Full audiobook on Spotify",price:5000,old:6000}] },
     { id:"devotional-30", title:"30-Day Devotional & Prayer Journal", cat:"Devotionals", tag:"Gift pick", tagGold:true,
       desc:"Thirty mornings of scripture, reflection and guided prayer, with journaling space for your own walk with God.",
       rating:4.9, reviews:364, hue:"linear-gradient(155deg,#2a6f97,#123c57)", pages:"120 pages",
-      formats:[{name:"eBook",note:"Fillable PDF, instant delivery",price:2500,old:3500}] },
+      formats:[{name:"Paperback/eBook",note:"Printed journal, shipped to you",price:5500,old:7000}] },
     { id:"ministers-course", title:"Ministers Wealth System — Course", cat:"Courses", tag:"8 modules",
       desc:"The complete 8-module training for pastors and ministry leaders: funding, structure, growth and sustainability.",
       rating:5.0, reviews:147, hue:"linear-gradient(155deg,#5b4a8a,#33265c)", pages:"8 modules · video + workbook", links:{selar:"https://selar.com/819hmty566"},
       formats:[{name:"Online course",note:"Lifetime access, instant",price:49999,old:75000},
-               {name:"Course + book",note:"Course plus eBook",price:54999,old:84500}] },
+               {name:"Course + book",note:"Course plus paperback shipped",price:54999,old:84500}] },
     { id:"sermon-pack", title:"Sermon & Teaching Audio Pack", cat:"Audio", tag:"",
       desc:"Twelve powerful teachings on faith, family and purpose — recorded live, ready for your phone or car.",
       rating:4.8, reviews:229, hue:"linear-gradient(155deg,#155e63,#0a3538)", pages:"12 teachings · audio", links:{spotify:""},
@@ -1071,11 +1072,11 @@
       desc:"Seven days of healing verses, short reflections and a prayer for each day — free for you and to share.",
       rating:4.8, reviews:402, hue:"linear-gradient(155deg,#0f766e,#083f3a)", pages:"7 days · PDF",
       links:{gumroad:""},
-      formats:[{name:"eBook",note:"PDF, delivered by Gumroad to your email",price:0,old:0}] },
+      formats:[{name:"eBook",note:"Free eBook, delivered to your email",price:0}] },
     { id:"family-workbook", title:"Kingdom Family Workbook", cat:"Devotionals", tag:"New",
       desc:"A guided workbook for couples and parents: building a home where faith is lived, not just spoken.",
       rating:4.7, reviews:96, hue:"linear-gradient(155deg,#38618c,#1b3550)", pages:"98 pages",
-      formats:[{name:"eBook",note:"Fillable PDF, instant delivery",price:3000,old:4000}] }
+      formats:[{name:"Paperback/eBook",note:"Printed workbook, shipped",price:6000,old:7500}] }
   ];
 
   var BUNDLE = { id:"ministry-bundle", title:"The Ministry Growth Bundle", cat:"Bundle",
@@ -1429,7 +1430,7 @@
       +   '<div class="meta-list">'
       +     '<div><b>Author:</b> Gabriel Aroboinonsen</div>'
       +     '<div><b>Length:</b> '+esc(p.pages)+'</div>'
-      +     '<div><b>Delivery:</b> Digital instantly</div>'
+      +     '<div><b>Delivery:</b> Digital instantly · paperback 1–5 working days</div>'
       +   '</div>'
       + '</div>';
     modal.classList.add("show"); overlay.classList.add("show");
@@ -1571,7 +1572,7 @@
       + '<h3>' + esc(payTitle()) + '</h3>'
       + '<p class="pay-item">Choose your store. The dollar price is shown on the store page before you pay.</p>'
       + '<div class="provider-list">'
-      +   '<button class="provider-btn" id="payAmazon"><span class="provider-mark gold">a</span><span><span class="pr-name">Amazon</span><span class="pr-note">Kindle eBook — delivered by Amazon</span></span><span class="pr-arrow">→</span></button>'
+      +   '<button class="provider-btn" id="payAmazon"><span class="provider-mark gold">a</span><span><span class="pr-name">Amazon</span><span class="pr-note">Paperback &amp; Kindle — shipped or delivered by Amazon</span></span><span class="pr-arrow">→</span></button>'
       +   '<button class="provider-btn" id="payGumroad"><span class="provider-mark">G</span><span><span class="pr-name">Gumroad</span><span class="pr-note">Instant digital delivery to your email</span></span><span class="pr-arrow">→</span></button>'
       + '</div>'
       + '<div class="pay-note" id="payNote" role="status"></div>'
