@@ -312,8 +312,8 @@
   }
 
   /* ---------- delivery options ---------- */
-  .options{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
-  @media(max-width:900px){.options{grid-template-columns:1fr}}
+  .options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+  @media(max-width:640px){.options{gap:12px}.option{padding:18px}}
   .option{
     background:var(--panel-2);border:1px solid var(--line);border-radius:var(--radius);padding:28px;
   }
@@ -672,8 +672,6 @@
   .about-card{background:linear-gradient(160deg,#242424,#181818)}
   footer{background:#161616}
   .hero-badge{background:#262626}
-.all-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;align-items:stretch}@media(max-width:800px){.all-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}}@media(max-width:460px){.all-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}}
-.card{display:flex;flex-direction:column;height:100%}.card-body{display:flex;flex-direction:column;flex:1}.card h3{height:63px!important;min-height:63px!important;margin:0!important;overflow:hidden;display:-webkit-box!important;-webkit-line-clamp:3;-webkit-box-orient:vertical}.pill-row{height:34px;flex-wrap:nowrap;overflow:hidden}.pill-row .price-pill{font-size:12px;white-space:nowrap}.pill-row .rating-pill{white-space:nowrap}.formats{display:flex;flex-wrap:nowrap;gap:6px;margin-top:auto;min-height:38px}.formats .fmt{flex:1 1 0;font-size:12px;padding:8px 4px;white-space:nowrap}.card-actions{margin-top:10px}.card-actions .add-btn{width:100%;min-height:54px}.card-sub-actions{min-height:44px}.shelf-row{align-items:stretch}.card-media{height:264px!important;overflow:hidden}.card-media .cover{height:264px!important;width:100%!important}
 </style>
 </head>
 <body>
@@ -686,7 +684,7 @@
       <span class="monogram" aria-hidden="true">GA</span>
       <span>
         <span class="brand-name">Gabriel Aroboinonsen</span>
-        <span class="brand-sub" id="userName" style="display:block;cursor:pointer" title="Sign in">Sign in</span>
+        <span class="brand-sub" style="display:block">Books &amp; Ministry Store</span>
       </span>
     </a>
     <nav class="nav-links" aria-label="Store">
@@ -704,26 +702,24 @@
 </header>
 
 <main id="top">
-<div style="text-align:center;padding:28px 16px 4px"><div style="font-family:Georgia,serif;font-size:clamp(26px,4vw,40px);font-weight:700">Gabriel Aroboinonsen <span style="color:#c9a227">Store</span></div><nav style="display:flex;gap:6px;justify-content:center;flex-wrap:nowrap;margin-top:16px"><a class="store-tab" data-filter="Books" href="#shop">Books</a><a class="store-tab" data-filter="Courses" href="#shop">Courses</a><a class="store-tab" data-filter="Devotionals" href="#shop">Ministry Resources</a><a class="store-tab" data-filter="Audio" href="#shop">Audio</a></nav></div><style>.store-tab{padding:8px 10px;font-size:13px;white-space:nowrap;border:1px solid rgba(201,162,39,.55);border-radius:999px;color:inherit;text-decoration:none;font-weight:600}</style>
-
 
   <!-- HERO -->
   <div class="hero">
     <div class="wrap hero-grid">
       <div>
-        <h1>Experience <em>God.</em> Find <em>meaning.</em> Live <em>fulfilled.</em></h1>
-        <p class="lead">Welcome to the official store of Gabriel Aroboinonsen. Shop life-changing books, devotionals, sermon resources and ministry training — in paperback and eBook, with audiobooks on Spotify, delivered globally.</p>
+        <span class="kicker">Books · Courses · Ministry Resources</span>
+        <h1>Words that build faith, <em>family</em> and future.</h1>
+        <p class="lead">Pastor | Host, LikeGod Podcast &amp; The Chronicles Show<br>Experience God. Find meaning. Live fulfilled.</p>
         <div class="hero-ctas">
           <a class="btn btn-primary" href="#shop">Shop the collection
             <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
           </a>
-          <a class="btn btn-ghost" href="#shop" onclick="setTimeout(function(){document.querySelectorAll('button').forEach(function(b){if(b.textContent.trim()==='Free')b.click();});},50)">Get Free Books</a>
           <a class="btn btn-ghost" href="#bundle">View the bundle deal</a>
         </div>
         <div class="hero-stats">
           <div><b>12,000+</b><span>READERS REACHED</span></div>
           <div><b>40+</b><span>RESOURCES</span></div>
-          <div><b>Global</b><span>DELIVERY</span></div>
+          <div><b>36</b><span>STATES DELIVERED</span></div>
         </div>
       </div>
       <div class="hero-books" aria-hidden="true">
@@ -753,7 +749,7 @@
       </div>
       <div class="trust-item">
         <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#8ab4f8" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7z"/><circle cx="7" cy="18.5" r="1.8"/><circle cx="17.5" cy="18.5" r="1.8"/></svg>
-        <div><b>Global delivery</b><span>Delivered globally</span></div>
+        <div><b>Nationwide delivery</b><span>Paperbacks shipped to all 36 states + FCT</span></div>
       </div>
       <div class="trust-item">
         <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#8ab4f8" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-4-7.5"/><path d="M21 3v6h-6"/></svg>
@@ -769,7 +765,7 @@
         <div>
           <div class="sec-eyebrow">The Collection</div>
           <h2>Shop books &amp; <em>resources</em></h2>
-          <p>Choose your format on every title — paperback for your shelf, eBook for your phone, audio for the road.</p>
+          <p>Choose your format on every title — paperback for your shelf, eBook for your phone, audio for the road. Paid resources check out with <b style="color:#fff">Buy Securely</b> in Dollars or Naira; free resources are <b style="color:#fff">Get Now</b> through Gumroad; audiobooks redirect to <b style="color:#fff">Spotify</b>. Sample catalogue shown — titles, prices, ratings, reviews and store figures are dummy placeholders to be replaced with your real ones.</p>
         </div>
       </div>
 
@@ -806,7 +802,7 @@
           <p>Three of our most-loved resources in one box — built for pastors, church workers and believers who want to grow in faith and in assignment.</p>
           <ul>
             <li><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#25d366" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg>The Wealthy Minister's Secret — paperback + eBook</li>
-            <li><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#25d366" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg>The Healing Scripture Weapons — paperback + audio on Spotify</li>
+            <li><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#25d366" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg>Spiritual Healing Weapons — paperback + audio on Spotify</li>
             <li><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#25d366" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg>30-Day Devotional &amp; Prayer Journal</li>
             <li><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#25d366" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg>Free nationwide delivery on the bundle</li>
           </ul>
@@ -836,28 +832,22 @@
       <div class="sec-head">
         <div>
           <div class="sec-eyebrow">Ordering Options</div>
-          <h2>Three ways to <em>receive</em> your order</h2>
-          <p>Pick what suits you at checkout. Digital items arrive in minutes; paperbacks are packed with care and tracked to your door.</p>
+          <h2>Two ways to <em>receive</em> your order</h2>
+          <p>Pick what suits you at checkout — digital with instant delivery, or physical with global delivery.</p>
         </div>
       </div>
       <div class="options">
         <div class="option">
           <div class="o-icon"><svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="#8ab4f8" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M10.5 18.5h3"/></svg></div>
-          <h3>Instant Digital</h3>
+          <h3>Digital</h3>
           <p>eBooks and courses are delivered to your email and phone immediately after payment; audiobooks and audio teachings open on Spotify — read or listen anywhere, anytime.</p>
           <div class="o-price">Free <span>· delivered in minutes</span></div>
         </div>
         <div class="option">
           <div class="o-icon"><svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="#8ab4f8" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7z"/><circle cx="7" cy="18.5" r="1.8"/><circle cx="17.5" cy="18.5" r="1.8"/></svg></div>
-          <h3>Doorstep Delivery</h3>
-          <p>Paperbacks and journals shipped nationwide with tracking. Lagos 1–2 working days; other states 2–5 working days.</p>
-          <div class="o-price">₦2,500 – ₦4,500 <span>· free over ₦50,000</span></div>
-        </div>
-        <div class="option">
-          <div class="o-icon"><svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="#8ab4f8" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-5.6-7-11a7 7 0 1 1 14 0c0 5.4-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></svg></div>
-          <h3>Pickup &amp; Church Orders</h3>
-          <p>Pick up at the ministry office, or place a bulk order for your church, cell group or book club with special group pricing.</p>
-          <div class="o-price">Free pickup <span>· bulk discounts available</span></div>
+          <h3>Physical</h3>
+          <p>Global delivery via Amazon &amp; other Shipping Partners — paperbacks delivered to your door, wherever you are.</p>
+          <div class="o-price">Global delivery <span>· via Amazon &amp; other Shipping Partners</span></div>
         </div>
       </div>
     </div>
@@ -869,8 +859,8 @@
       <div class="about-card">
         <div class="monogram" aria-hidden="true">GA</div>
         <h3>Gabriel Aroboinonsen</h3>
-        <div class="role">Author · Teacher · Ministry Leader</div>
-        <p>Gabriel writes and teaches to help believers live free, fruitful and full of faith — at home, in church and in the marketplace. Every resource in this store carries that same assignment.</p>
+        <div class="role">Pastor | Host, LikeGod Podcast &amp; The Chronicles Show</div>
+        <p>Experience God. Find meaning. Live fulfilled.</p>
       </div>
       <div class="about-copy">
         <div class="sec-eyebrow">About the Store</div>
@@ -932,10 +922,10 @@
           <span class="monogram" aria-hidden="true">GA</span>
           <span>
             <span class="brand-name">Gabriel Aroboinonsen</span>
-            <span class="brand-sub" id="userName" style="display:block;cursor:pointer" title="Sign in">Sign in</span>
+            <span class="brand-sub" style="display:block">Books &amp; Ministry Store</span>
           </span>
         </a>
-        <p>Books, devotionals, courses and ministry resources to build faith, family and future.</p>
+        <p>Pastor | Host, LikeGod Podcast &amp; The Chronicles Show<br>Experience God. Find meaning. Live fulfilled.</p>
       </div>
       <div>
         <h4>Shop</h4>
@@ -988,15 +978,9 @@
       <label class="ship-opt"><input type="radio" name="ship" value="digital" aria-label="Instant digital delivery" checked>
         <span><span class="s-name">Instant digital</span><span class="s-note">eBook / audio to email &amp; phone</span></span>
         <span class="s-cost">Free</span></label>
-      <label class="ship-opt"><input type="radio" name="ship" value="lagos" aria-label="Lagos delivery">
-        <span><span class="s-name">Lagos delivery</span><span class="s-note">1–2 working days, tracked</span></span>
-        <span class="s-cost">₦2,500</span></label>
-      <label class="ship-opt"><input type="radio" name="ship" value="nationwide" aria-label="Nationwide delivery">
-        <span><span class="s-name">Nationwide delivery</span><span class="s-note">2–5 working days, tracked</span></span>
-        <span class="s-cost">₦4,500</span></label>
-      <label class="ship-opt"><input type="radio" name="ship" value="pickup" aria-label="Pickup or church order">
-        <span><span class="s-name">Pickup / church order</span><span class="s-note">Collect at the ministry office</span></span>
-        <span class="s-cost">Free</span></label>
+      <label class="ship-opt"><input type="radio" name="ship" value="physical" aria-label="Physical global delivery via Amazon and other Shipping Partners">
+        <span><span class="s-name">Physical</span><span class="s-note">Global delivery via Amazon &amp; other Shipping Partners</span></span>
+        <span class="s-cost">At partner checkout</span></label>
     </div>
     <div class="totals">
       <div><span>Subtotal</span><span id="subTotal">₦0</span></div>
@@ -1041,7 +1025,7 @@
       rating:4.9, reviews:618, hue:"linear-gradient(155deg,#128c4b,#075e33)", pages:"14 days · PDF",
       links:{gumroad:""},
       formats:[{name:"eBook",note:"PDF, delivered by Gumroad to your email",price:0,old:0}] },
-    { id:"healing-weapons", title:"The Healing Scripture Weapons", cat:"Books", tag:"Featured", tagGold:true,
+    { id:"healing-weapons", title:"Spiritual Healing Weapons", cat:"Books", tag:"New",
       desc:"Prayers, scriptures and declarations for healing of body, soul and spirit — a weapon for every believer's shelf.",
       rating:4.8, reviews:286, hue:"linear-gradient(155deg,#14608f,#0a2e47)", pages:"176 pages", links:{spotify:""},
       formats:[{name:"Paperback",note:"Printed book, shipped to you",price:7500,old:9500},
@@ -1090,8 +1074,8 @@
     formats:[{name:"Bundle box + digital",note:"3 resources, free delivery",price:24999,old:38500}] };
 
   var CATS = ["All","Free","Books","Devotionals","Courses","Audio"];
-  var SHIPPING = { digital:0, lagos:2500, nationwide:4500, pickup:0 };
-  var SHIP_NAMES = { digital:"Instant digital", lagos:"Lagos delivery", nationwide:"Nationwide delivery", pickup:"Pickup / church order" };
+  var SHIPPING = { digital:0, physical:0 };
+  var SHIP_NAMES = { digital:"Digital — instant delivery", physical:"Physical — global delivery via Amazon & other Shipping Partners" };
 
   /* ---------- state ---------- */
   var state = { cat:"All", query:"", sort:"featured", cart:{}, wish:{}, chosen:{} };
@@ -1119,7 +1103,7 @@
 
   /* hero + bundle covers */
   var heroCovers = document.querySelectorAll(".hero-books .cover");
-  [PRODUCTS[2], PRODUCTS[0], PRODUCTS[3]].forEach(function(p,i){
+  [PRODUCTS[2], PRODUCTS[1], PRODUCTS[0]].forEach(function(p,i){
     if(heroCovers[i]) heroCovers[i].outerHTML = coverHTML(p, heroCovers[i].className.replace("cover","").trim());
   });
   var bundleCovers = document.querySelectorAll(".bundle-books .cover");
@@ -1173,10 +1157,9 @@
       ? '<button class="add-btn buy-btn get-btn" data-get="'+p.id+'" aria-label="Get '+esc(p.title)+' free via Gumroad"><span class="cta-main">Get Now</span><span class="cta-sub">Free</span></button>'
       : audio
         ? '<button class="add-btn buy-btn spotify-btn" data-buy="'+p.id+'" aria-label="Listen to '+esc(p.title)+' on Spotify"><span class="cta-main">'+SPOTIFY_SVG+'Listen on Spotify</span><span class="cta-sub">Audiobook</span></button>'
-        : (f.name==='Paperback' ? '<button class="add-btn buy-btn" data-buy="'+p.id+'" aria-label="Buy '+esc(p.title)+' on Amazon"><span class="cta-main">Buy on Amazon</span><span class="cta-sub">Price on Amazon</span></button>' : '<button class="add-btn buy-btn" data-buy="'+p.id+'" aria-label="Buy '+esc(p.title)+' securely"><span class="cta-main">'+lockSvg+'Buy Securely</span></button>');
+        : '<button class="add-btn buy-btn" data-buy="'+p.id+'" aria-label="Buy '+esc(p.title)+' securely"><span class="cta-main">'+lockSvg+'Buy Securely</span></button>';
     var pricePill = p.free
       ? '<span class="price-pill free-pill">FREE</span>'
-      : f.name==="Paperback" ? '<span class="price-pill" style="background:#ff9900;color:#111;font-weight:700">amazon</span>'
       : '<span class="price-pill">'+money(f.price)+(f.old ? ' <s>'+money(f.old)+'</s>' : '')+'</span>';
     return '<article class="card">'
       + '<div class="card-media">'
@@ -1205,7 +1188,7 @@
     if(!list.length) return "";
     var id = "shelf-row-" + (++shelfSeq);
     return '<div class="shelf"><div class="shelf-head"><h3 class="shelf-title">'+esc(title)+'</h3>'
-      + '<button class="shelf-arrow" data-seeall="'+id+'" aria-label="See all '+esc(title)+' row">'
+      + '<button class="shelf-arrow" data-scroll="'+id+'" aria-label="Scroll '+esc(title)+' row">'
       + '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></div>'
       + '<div class="shelf-row" id="'+id+'">' + list.map(cardHTML).join("") + '</div></div>';
   }
@@ -1213,7 +1196,7 @@
   function renderGrid(){
     shelfSeq = 0;
     if(state.cat==="All" && !state.query && state.sort==="featured"){
-      var top = PRODUCTS.filter(function(p){return p.id!=="free-prayer-guide";}).slice().sort(function(a,b){return (b.id==="healing-weapons")-(a.id==="healing-weapons") || b.reviews-a.reviews;}).slice(0,6);
+      var top = PRODUCTS.slice().sort(function(a,b){return b.reviews-a.reviews;}).slice(0,6);
       grid.innerHTML =
           shelfHTML("Check out the topselling books of 2026", top)
         + shelfHTML("Books", PRODUCTS.filter(function(p){return p.cat==="Books";}))
@@ -1232,12 +1215,10 @@
   }
 
   grid.addEventListener("click", function(e){
-    var sc = e.target.closest("[data-seeall]");
+    var sc = e.target.closest("[data-scroll]");
     if(sc){
-      var shelfEl = sc.closest(".shelf");
-      var titleEl = shelfEl ? shelfEl.querySelector(".shelf-title") : null;
-      var rowEl = document.getElementById(sc.getAttribute("data-seeall"));
-      if(rowEl){ grid.innerHTML = '<div class="shelf"><div class="shelf-head"><h3 class="shelf-title">'+(titleEl?titleEl.textContent:"All")+'</h3></div><div class="all-grid">'+rowEl.innerHTML+'</div></div>'; grid.scrollIntoView({behavior:"smooth"}); }
+      var row = document.getElementById(sc.getAttribute("data-scroll"));
+      if(row) row.scrollBy({left: Math.max(row.clientWidth*0.8, 320), behavior:"smooth"});
       return;
     }
     var fmt = e.target.closest("[data-fmt]");
@@ -1336,7 +1317,7 @@
     }
     var sub = subtotal(), ship = shipCost();
     $("#subTotal").textContent = money(sub);
-    $("#shipTotal").textContent = ship===0 ? "Free" : money(ship);
+    $("#shipTotal").textContent = shipChoice()==="physical" ? "At partner checkout" : (ship===0 ? "Free" : money(ship));
     $("#grandTotal").textContent = money(sub + ship);
     $("#checkoutBtn").disabled = !items.length;
   }
@@ -1656,6 +1637,5 @@
   renderCart();
 })();
 </script>
-<script>(function(){var el=document.getElementById('userName');function show(){var n=localStorage.getItem('storeUserName');el.textContent=n?n:'Sign in';}el.addEventListener('click',function(e){e.preventDefault();var n=prompt('Enter your name');if(n){localStorage.setItem('storeUserName',n.trim());show();}});show();document.querySelectorAll('.store-tab').forEach(function(t){t.addEventListener('click',function(){var f=t.getAttribute('data-filter');setTimeout(function(){document.querySelectorAll('button').forEach(function(b){if(b.textContent.trim()===f)b.click();});},50);});});})();</script>
 </body>
 </html>
